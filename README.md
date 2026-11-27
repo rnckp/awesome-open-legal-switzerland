@@ -27,6 +27,7 @@ Related Swiss guides: [open data sources and tools](https://github.com/rnckp/awe
     - [Alternative Interfaces](#alternative-interfaces)
 - [Legislative Process, Parliament & Direct Democracy](#legislative-process-parliament--direct-democracy)
   - [Parliamentary Data](#parliamentary-data)
+  - [Federal Consultations](#federal-consultations)
   - [Direct Democracy & Political Transparency](#direct-democracy--political-transparency)
 - [Judicial Decisions](#judicial-decisions)
   - [Federal Courts](#federal-courts)
@@ -110,6 +111,7 @@ Free official law collections for all 26 cantons, ordered by canton code:
 #### Alternative Interfaces
 
 - [odat.ch (Zürich)](https://zh.odat.ch/) - Independent, minimalist presentation of Zurich's cantonal legislation (formerly ZHLAW), run by the non-profit Forma Legis; offers an [API](https://www.odat.ch/en/api-license-en.html) and CC BY-SA 4.0 licensing where rights exist. Currently in advanced beta.
+- [lexhelvetica New Law Calendar](https://lexhelvetica.ch/en/neues-recht) - Independent calendar of when federal acts, treaties, and selected cantonal enactments enter into force, change, or expire. Links to official publications and identifies affected provisions where available.
 
 ## Legislative Process, Parliament & Direct Democracy
 
@@ -119,10 +121,14 @@ Free official law collections for all 26 cantons, ordered by canton code:
 - [OpenParlData.ch](https://openparldata.ch/) - Independent, harmonized [API](https://api.openparldata.ch/documentation) for political actors, parliamentary business, and votes at federal, cantonal, and municipal levels. Coverage varies by parliament.
 - [Official Bulletins](https://www.parlament.ch/de/ratsbetrieb/amtliches-bulletin) - Full transcripts of Federal Assembly debates from 1891 onward.
 
+### Federal Consultations
+
+- [Federal Consultations Portal](https://www.consultations.admin.ch/consultations/ui/index.html) - Official portal for checking deadlines and submitting responses online for listed federal consultations. [Fedlex](https://www.fedlex.admin.ch/de/consultation-procedures) lists planned, ongoing, and completed procedures.
+
 ### Direct Democracy & Political Transparency
 
 - [Swissvotes](https://swissvotes.ch/page/dataset) - Dataset and codebook for all Swiss federal popular votes since 1848. Available as CSV and XLSX under CC BY 4.0.
-- [Federal Popular Votes Dashboard](https://abstimmungen.admin.ch/en/overview) - Official results and open data for federal popular votes.
+- [Federal Popular Votes Dashboard](https://abstimmungen.admin.ch/en/overview) - Official results for federal popular votes. The Federal Statistical Office publishes vote-day JSON data for [federal ballots](https://opendata.swiss/de/dataset/echtzeitdaten-am-abstimmungstag-zu-eidgenoessischen-abstimmungsvorlagen) and [cantonal ballots](https://opendata.swiss/de/dataset/echtzeitdaten-am-abstimmungstag-zu-kantonalen-abstimmungsvorlagen).
 - [Political Rights: Historical Data](https://www.bk.admin.ch/bk/de/home/politische-rechte/gebrauch-der-volksrechte.html) - Official historical lists of federal votes, popular initiatives, optional and mandatory referendums, and procedural decisions.
 - [Political-Financing Disclosures](https://politikfinanzierung.efk.admin.ch/) - Official Federal Audit Office register of federal campaign, party, and donation disclosures, with [Excel exports](https://politikfinanzierung.efk.admin.ch/app/de/exports/).
 - [Lobbywatch](https://lobbywatch.ch/datenexport/) - Independent data on parliamentary interests and access badges. Downloads include CSV, JSON, SQL, and GraphML; REST, GraphQL, and SPARQL interfaces are also available. CC BY-SA 4.0.
@@ -133,7 +139,7 @@ Free official law collections for all 26 cantons, ordered by canton code:
 
 ### Federal Courts
 
-- [Federal Supreme Court](https://www.bger.ch/index/juridiction/jurisdiction-inherit-template/jurisdiction-recht.htm) - Official full-text databases: selected leading decisions (BGE) from 1954, other judgments largely from 2000 and comprehensively from 2007. The overview also links earlier BGE volumes. Judgments are generally anonymized and published in the language of the proceedings.
+- [Federal Supreme Court](https://www.bger.ch/index/juridiction/jurisdiction-inherit-template/jurisdiction-recht.htm) - Official full-text databases with leading decisions (BGE) from 1954 and other judgments largely from 2000 and comprehensively from 2007. Judgments are generally anonymized and published in the language of the proceedings. The University of Bern's [BGE archive](https://www.servat.unibe.ch/dfr/dfr_bge00.html) provides the 1875–1953 volumes by citation.
 - [Federal Administrative Court (BVGer)](https://bvger.weblaw.ch/dashboard) - Official search for published Federal Administrative Court decisions, hosted by Weblaw.
 - [Federal Criminal Court (BStGer)](https://bstger.weblaw.ch/) - Official search for published Federal Criminal Court decisions, hosted by Weblaw; selected decisions form the TPF report series.
 - [Federal Patent Court](https://www.bundespatentgericht.ch/rechtsprechung/aktuelle-entscheide) - Official collection of patent-dispute judgments, with an archive from 2012 onward.
@@ -145,6 +151,7 @@ Independent aggregators provide cross-court search for cantonal decisions; offic
 
 - [OpenCaseLaw](https://opencaselaw.ch/) - Independent search across published Swiss court and regulatory decisions, federal and cantonal legislation, and legislative history, with citation links and [source-by-source coverage](https://opencaselaw.ch/coverage/). Offers a CLI, a [REST API](https://opencaselaw.ch/api/), a [Parquet decision dataset](https://huggingface.co/datasets/voilaj/swiss-caselaw), and [hosted MCP access](https://opencaselaw.ch/mcp/). The publisher releases the Swiss corpus under CC0. Third-party materials have separate terms. [Source code](https://github.com/jonashertner/opencaselaw) (MIT).
 - [Entscheidsuche.ch](https://entscheidsuche.ch/search?query=%2a) - Non-profit search across published federal and cantonal decisions, with an [API](https://entscheidsuche.ch/pdf/EntscheidsucheAPI.pdf), [document downloads](https://entscheidsuche.ch/docs/), and [source repositories](https://github.com/entscheidsuche). Offers [hosted MCP search and full-text retrieval](https://mcp.entscheidsuche.ch/) without an API key; [MCP-server code](https://github.com/entscheidsuche/entscheidsuche-mcp) declares MIT in its package metadata.
+- [BGEx](https://bgex.ch/en/info) - Independent Swiss legal search with filters for decisions citing specific versions of statutory provisions and machine-transcribed BGE volumes from 1875–1953. Search and browser-local annotations are free without an account.
 
 ### Specialist Collections
 
@@ -152,6 +159,7 @@ Independent aggregators provide cross-court search for cantonal decisions; offic
 - [Federal Housing Office Tenancy-Law Decisions](https://www.bwo.admin.ch/de/mitteilungen-zum-mietrecht) - Official selection of cantonal civil-court decisions on tenancy law, published as extracts in the «Mitteilungen zum Mietrecht» and searchable through the linked decision database.
 - [Equality Law](https://www.equality-law.ch/de/) - Free nationwide database of court and conciliation cases concerning the Gender Equality Act, with commentary and procedural resources in DE/FR/IT. Unifies the former regional equality-law databases.
 - [Federal Commission against Racism Case Database](https://www.ekr.admin.ch/dienstleistungen/d518.html) - Searchable, anonymized summaries of criminal decisions concerning the anti-discrimination provisions of the Criminal Code and Military Criminal Code. Summaries are available online and as PDFs; coverage is not exhaustive.
+- [Ticino Case-Law Indexes](https://www4.ti.ch/can/sgcds/legislazione/indici-e-massimari) - Free Italian-language PDF indexes to decisions published in the canton’s legal reports and journals since 1975, covering administrative, tax, civil, and criminal law. Full volumes are sold separately.
 
 ## Administrative Decisions & Regulatory Practice
 
@@ -159,10 +167,11 @@ Decisions, reports, and recommendations from public authorities and regulatory b
 
 - [Federal Administrative Practice (VPB/JAAC/GAAC)](https://www.bar.admin.ch/de/amtsdruckschriften-weitere-digitalisierte-unterlagen) - Decisions, legal opinions, leading Federal Council and administration decisions, and reports concerning federal administrative law.
 - [Federal Office of Justice Reports and Legal Opinions](https://www.bj.admin.ch/de/berichte-und-gutachten) - Official reports, legal opinions, and analyses on constitutional and administrative law, federal competences, civil law, and legislative reform. Documents are freely downloadable in their original publication language.
-- [Swiss Practice in Public International Law (FDFA)](https://www.eda.admin.ch/fr/droit-international-public) - Official PDF compilation of Swiss practice in public international law for 2012 to 2024, linked under Documents. Useful for researching Swiss legal positions and the application of international law.
+- [Swiss Practice in Public International Law (FDFA)](https://www.eda.admin.ch/dam/en/sd-web/8oELjOlaHHY0/pratique-suisse-matiere-droit-international-public-2012-2024.pdf) - French-language PDF compilation of Swiss practice for 2012–2024, published in October 2026. Useful for researching Swiss legal positions and the application of international law.
 - [FINMA Enforcement Reporting](https://www.finma.ch/en/documentation/enforcement-reporting/) - Selected rulings, searchable anonymized enforcement case reports, related court decisions, and enforcement statistics.
 - [Swiss Takeover Board (UEK)](https://www.takeover.ch/transactions/search) - Official search for takeover decisions and transaction documents, including offer prospectuses and fairness opinions. Search decisions by full text, subject, date, or decision number.
 - [Competition Commission Decisions](https://www.weko.admin.ch/en/decisions-2) - COMCO/WEKO competition-law decisions, investigation reports, and merger opinions.
+- [Price Supervisor Rulings](https://www.preisueberwacher.admin.ch/de/formelle-entscheide) - Selected administrative rulings and related court decisions on price regulation. The Price Supervisor also publishes [recommendations](https://www.preisueberwacher.admin.ch/de/antraege) and [settlements](https://www.preisueberwacher.admin.ch/de/einvernehmliche-regelungen).
 - [FDPIC Findings and Rulings](https://www.edoeb.admin.ch/en/rulings) - Published findings and administrative rulings of general interest under the Federal Act on Data Protection.
 - [FDPIC Freedom of Information Recommendations](https://www.edoeb.admin.ch/en/recommendations-according-to-foia) - Recommendations issued after unsuccessful mediation under the Freedom of Information Act.
 - [ElCom Decisions](https://www.elcom.admin.ch/en/decisions-en) - Decisions of the independent electricity regulator concerning tariffs, grid access, security of supply, and international electricity trading.
@@ -200,6 +209,9 @@ Official guidance on applying or drafting legislation, and practical research gu
 - [Zefix](https://opendata.swiss/en/dataset/zefix-zentraler-firmenindex) - Official Central Business Name Index with daily updated company core data, Linked Open Data, and a REST API.
 - [UID Web Service](https://www.bk.admin.ch/de/uid-webservice) - Official SOAP/XML service for the Swiss enterprise identification register. Public company search and VAT-number validation require no registration; public services are limited to 20 requests per minute.
 - [Swissreg](https://www.swissreg.ch/) - Official publication and search service for Swiss trademarks, patents, designs, supplementary protection certificates, and emblems. A documented [IPI Data Delivery API](https://www.swissreg.ch/public/apidocs/) is available with registration.
+- [FINMA Authorisations](https://www.finma.ch/en/finma-public/authorised-institutions-individuals-and-products/) - Official name search and downloadable lists for authorised financial institutions and products, with a separate [register of insurance intermediaries](https://www.finma.ch/en/supervision/versicherungsvermittler/registersuche/).
+- [Federal Audit Oversight Authority Register](https://erab.rab-asr.ch/) - Official search for individuals and firms that hold or previously held an authorisation to carry out statutory audits. The authority explains the [authorisation categories](https://www.rab-asr.ch/de/zulassung).
+- [Federal Foundation Directory (ESA)](https://www.esa.admin.ch/de/stiftungsverzeichnis) - Official XLSX directory focused on active foundations under federal supervision. For broader coverage, see Zefix.
 - [SECO Sanctions Data](https://www.seco.admin.ch/en/searching-for-subjects-sanctions) - Searchable and machine-readable consolidated list of sanctioned individuals, companies, and organizations, with XML data, value lists, and an XSD specification.
 - [Public-Law Restrictions on Landownership (PLR/ÖREB/RDPPF Cadastre)](https://www.swisstopo.admin.ch/en/plr-cadastre) - Official public information on restrictions affecting individual parcels. The documented [extract web service](https://www.cadastre-manual.admin.ch/fr/service-web-rdppf-appel-extrait) connects to cantonal systems and supports PDF and XML extracts, with optional JSON support.
 - [Transport Undertakings and Concessions Register (BAV)](https://www.bav.admin.ch/de/verzeichnis-der-transportunternehmen) - Official register of transport undertakings holding or formerly holding federal concessions, permits, or approvals. Search rights and associated routes or installations, with CSV exports; historical coverage is incomplete.
@@ -253,7 +265,7 @@ The [Swiss Federal Archives AppLab](https://applab.bar.admin.ch/de/datenbanken-u
 
 Corpora and benchmarks for empirical research and software evaluation. Dates refer to the linked release or corpus; benchmark subsets may omit documents or text sections. Check dataset cards for selection criteria, versions and reuse terms.
 
-- [Swiss Federal Supreme Court Dataset (SCD)](https://zenodo.org/records/14867950) - Federal Supreme Court case metadata for 2007–2024 in CSV, with judgment texts in a separate Parquet file. The linked release reports interrupted updates as of October 2025; see its status note before assuming current coverage.
+- [Swiss Federal Supreme Court Dataset (SCD)](https://zenodo.org/records/14867950) - Federal Supreme Court case metadata for 2007–2024 in CSV, with judgment texts in a separate Parquet file. The publisher lists CC BY 4.0 and reports interrupted updates as of October 2025.
 - [Swiss Judgment Prediction (FSCS Corpus)](https://zenodo.org/records/5529712) - Federal Supreme Court judgment texts from 2000–2020 in German, French, and Italian for natural-language processing and judgment prediction. [Experiment code](https://github.com/JoelNiklaus/SwissJudgementPrediction).
 - [Swiss Landmark Decisions Summarization (SLDS)](https://huggingface.co/datasets/ipst/slds) - Federal Supreme Court rulings paired with official headnote summaries for cross-language summarization in German, French, and Italian. CC BY 4.0.
 - [RCDS Swiss Legal Datasets](https://huggingface.co/rcds/datasets) - Research dataset collection for Swiss legal retrieval, citation extraction, classification, summarization, and judgment prediction. Coverage and licences vary by dataset.
