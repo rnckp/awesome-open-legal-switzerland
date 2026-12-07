@@ -112,6 +112,7 @@ Free official law collections for all 26 cantons, ordered by canton code:
 
 - [odat.ch (Zürich)](https://zh.odat.ch/) - Independent, minimalist presentation of Zurich's cantonal legislation (formerly ZHLAW), run by the non-profit Forma Legis; offers an [API](https://www.odat.ch/en/api-license-en.html) and CC BY-SA 4.0 licensing where rights exist. Currently in advanced beta.
 - [lexhelvetica New Law Calendar](https://lexhelvetica.ch/en/neues-recht) - Independent calendar of when federal acts, treaties, and selected cantonal enactments enter into force, change, or expire. Links to official publications and identifies affected provisions where available.
+- [Balio Municipal Building Regulations](https://balio.ch/bauordnung) - Independent overview of municipal building and zoning regulations for more than 2,000 Swiss municipalities, browsable by canton, with the version in force, pending revisions, zones, and links to the official documents. Free to read without an account in DE/FR/IT/EN; per-zone figures and parcel-level analysis are paid.
 
 ## Legislative Process, Parliament & Direct Democracy
 
